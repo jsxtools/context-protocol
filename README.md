@@ -150,7 +150,7 @@ removeContextListener(element, context, callback)
 import { ContextConsumerMixin, ContextProviderMixin, createContext } from "context-protocol/mixins"
 
 type Theme = "light" | "dark"
-const themeContext = createContext<Theme>("light")
+const themeContext = createContext<Theme>("theme")
 
 // create a custom element that provides context
 class ThemeProvider extends ContextProviderMixin(HTMLElement) {
